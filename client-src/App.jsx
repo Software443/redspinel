@@ -35,8 +35,13 @@ function Pitch() {
         <g fill="none" stroke="#F2A9B0" strokeWidth="2.5"><path d="M210 30v200"/><circle cx="210" cy="130" r="32"/><rect x="40" y="80" width="56" height="100"/><rect x="324" y="80" width="56" height="100"/></g>
         <g fill="#8F7FE0"><circle cx="150" cy="70" r="6"/><circle cx="300" cy="190" r="6"/><circle cx="250" cy="100" r="6"/></g>
       </g>
-      <circle cx="372" cy="214" r="22" fill="#fff" stroke="#D5CFF3" strokeWidth="3"/>
-      <path d="m372 202 10 7-4 12h-12l-4-12z" fill="#5B4BC4"/>
+      <g className="pitch-ball">
+        <g className="pitch-ball-spin">
+          <circle cx="372" cy="214" r="22" fill="#fff" stroke="#5B4BC4" strokeWidth="2.5"/>
+          <path d="m372 202 7 5-3 8h-8l-3-8z" fill="#1D1B2E"/>
+          <path d="m368 198 4 4 4-4-1-4h-6zM383 205l5 3-2 6-5-2 1-5zM369 226l3-6 5 1 2 6-5 3zM357 208l5-3 3 5-3 5-5-2z" fill="#1D1B2E"/>
+        </g>
+      </g>
     </svg>
   )
 }
